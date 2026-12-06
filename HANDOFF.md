@@ -3,6 +3,7 @@
 2026年11月9日時点。作業時はまずこのファイルを確認して進める（READMEは通常読む必要なし）。
 
 - 公開URL：<https://kakkun15.github.io/tooku-no-mado/>（GitHub Pages、main ブランチをそのまま公開。反映まで数分）
+- Google検索：Search Console に URLプレフィックスで登録（12/7）。確認は HTMLタグ（`index.html` の `google-site-verification`。緊急放送網とは別のタグ、消さない）。`sitemap.xml` は一番上、ページを増やしたら足して lastmod を直す。
 - リポジトリ：`kakkun15/tooku-no-mado`
 - 派生元：[終末ニュース](https://github.com/kakkun15/shuumatsu-news)、[ゆきころバトル](https://github.com/kakkun15/yukikoro-battle)
 
